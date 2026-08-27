@@ -29,4 +29,9 @@ fun main(args: Array<String>) {
 
     //可以把函式或建構式參數型態宣告為nullable，這樣就能傳null給它
     printInt(null)
+
+    //建立nullable型態的陣列
+    //var myArray: Array<String?> = arrayOf("Hi", "Hello")
+    //但陣列初始化時就含null，編譯器會自動保存為nullable型態
+    var myArray = arrayOf("Hi", "Hello", null)
 }
