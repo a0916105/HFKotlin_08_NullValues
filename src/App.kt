@@ -8,6 +8,16 @@ class Wolf {
     }
 }
 
+class MyWolf {
+    //屬性也能宣告為nullable
+    var wolf: Wolf? = Wolf()
+
+    fun myFunction() {
+        //使用安全呼叫(?.)確保不是null時才呼叫
+        wolf?.eat()
+    }
+}
+
 //可以把函式或建構式參數型態宣告為nullable
 fun printInt(x: Int?) {
     println(x)
@@ -27,11 +37,15 @@ fun main(args: Array<String>) {
         w.eat()
     }
 
+    //使用安全呼叫(?.)確保不是null時才呼叫
+    var x = w?.hunger
+    println("The value of x is $x")
+
     //可以把函式或建構式參數型態宣告為nullable，這樣就能傳null給它
     printInt(null)
 
     //建立nullable型態的陣列
     //var myArray: Array<String?> = arrayOf("Hi", "Hello")
     //但陣列初始化時就含null，編譯器會自動保存為nullable型態
-    var myArray = arrayOf("Hi", "Hello", null)
+    var myArray = arrayOf("Hi", "Hello", null)  //var myArray: Array<String?> = arrayOf("Hi", "Hello", null)
 }
