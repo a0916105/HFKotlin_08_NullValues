@@ -13,6 +13,11 @@ fun printInt(x: Int?) {
     println(x)
 }
 
+//定義函式回傳型態為nullable
+fun getAlphaWolf(): Wolf? {
+    return Wolf()
+}
+
 fun main(args: Array<String>) {
     //nullable型態是可以設為null值的形態
     //宣告nullable型態是在型態的結尾加上?
