@@ -8,6 +8,11 @@ class Wolf {
     }
 }
 
+//可以把函式或建構式參數型態宣告為nullable
+fun printInt(x: Int?) {
+    println(x)
+}
+
 fun main(args: Array<String>) {
     //nullable型態是可以設為null值的形態
     //宣告nullable型態是在型態的結尾加上?
@@ -16,4 +21,7 @@ fun main(args: Array<String>) {
     if (w != null) {
         w.eat()
     }
+
+    //可以把函式或建構式參數型態宣告為nullable，這樣就能傳null給它
+    printInt(null)
 }
