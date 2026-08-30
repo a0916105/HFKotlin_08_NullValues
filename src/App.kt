@@ -41,6 +41,11 @@ fun main(args: Array<String>) {
     var x = w?.hunger
     println("The value of x is $x")
 
+    //可以串接安全呼叫
+    var myWolf = MyWolf()
+    myWolf?.wolf?.hunger = 8    //如果myWolf不是null，且wolf不是null，可以取得或設定hunger。否則，使用null或沒有設定(賦值)
+    println("The value of myWolf?.wolf?.hunger is ${myWolf?.wolf?.hunger}")
+
     //可以把函式或建構式參數型態宣告為nullable，這樣就能傳null給它
     printInt(null)
 
