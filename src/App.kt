@@ -53,4 +53,11 @@ fun main(args: Array<String>) {
     //var myArray: Array<String?> = arrayOf("Hi", "Hello")
     //但陣列初始化時就含null，編譯器會自動保存為nullable型態
     var myArray = arrayOf("Hi", "Hello", null)  //var myArray: Array<String?> = arrayOf("Hi", "Hello", null)
+    for (item in myArray) {
+        //使用?.let在值不是null時執行程式，然後在let內文使用it來引用它
+        item?.let { println(it) }   //if (item != null) { println(it) }
+    }
+
+    //使用?.let在值不是null時執行程式，然後在let內文使用it來引用它
+    getAlphaWolf()?.let { it.eat() }
 }
