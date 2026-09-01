@@ -41,6 +41,10 @@ fun main(args: Array<String>) {
     var x = w?.hunger
     println("The value of x is $x")
 
+    //使用?:(Elvis運算子)取代if else
+    var y = w?.hunger ?: -1 //if (w != null && w.hunger != null) w.hunger else -1
+    println("The value of y is $y")
+
     //可以串接安全呼叫
     var myWolf = MyWolf()
     myWolf?.wolf?.hunger = 8    //如果myWolf不是null，且wolf不是null，可以取得或設定hunger。否則，使用null或沒有設定(賦值)
