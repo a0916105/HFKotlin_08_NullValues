@@ -64,4 +64,8 @@ fun main(args: Array<String>) {
 
     //使用?.let在值不是null時執行程式，然後在let內文使用it來引用它
     getAlphaWolf()?.let { it.eat() }
+
+    //非null斷言運算子!!會在物件是null時丟出NullPointerException
+    w = null
+    var z = w!!.hunger
 }
